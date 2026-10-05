@@ -13,6 +13,9 @@ Below are the links to them, the live articles are hosted on my blog. <br>
 <h2> CyberSci 2025 (Regionals): </h2>
 <a href="https://n-mcclure.github.io/blog-post.html?slug=cybersci-ctf-2025-they-didnt-listen-warmup" target="__blank__"> They Didn't Listen (Warmup)</a>
 
+<h2> Flare - Darkroom CTF 2026: </h2>
+<a href="https://n-mcclure.github.io/blog-post.html?slug=flare-darkroom-ctf-the-drive-by" target="__blank__"> Challenge 1 - The Drive By</a><br>
+
 <hr>
 
 # Hacking & Research Write-Ups
@@ -31,4 +34,4 @@ Below are the links to them, the live articles are hosted on my blog. <br>
 <a href="https://n-mcclure.github.io/blog-post.html?slug=iss-news-january-26-2026-multi-stage-phishing-campaign-targets-russia" target="__blank__"> Jan 26th 2026 - Multi-Stage Phishing Campaign Targets Russia</a><br>
 <a href="https://n-mcclure.github.io/blog-post.html?slug=iss-news-february-9-2026-wordpress-plugin-sqli-vuln-impacts-40k-sites" target="__blank__">Feb 9th 2026 - WordPress Plugin SQL Injection Vuln Impacts 40K Sites</a><br>
 <a href="https://n-mcclure.github.io/blog-post.html?slug=iss-news-march-9-2026-wordpress-plugin-bug-allows-attackers-to-create-admin-accounts" target="__blank__">Mar 9th 2026 - WordPress Plugin Bug Allows Attackers To Create Admin Accounts</a><br>
-<a href="https://n-mcclure.github.io/blog-post.html?slug=iss-news-march-23-2026-darksword-ios-exploit-kit" target="__blank__"> Mar 23rd 2026 - DarkSword IOS Exploit Kit</a><br>
+<br>
