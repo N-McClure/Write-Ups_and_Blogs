@@ -1,6 +1,6 @@
 # Repo of Write-Ups and Blog Posts
-I am going to try to start writing write-ups to some of the challenges that I complete and attempt at CTFs that I attend. <br>
-Below are the links to them, the live articles are hosted on my blog. <br>
+This is a collection of articles and write-ups that I have written to document some side quests, security news, and solutions challenges done at CTFs. <br>
+Below are the links to them, the live articles are hosted on my site. <br>
 <strong>My Blog: </strong> <a href="https://n-mcclure.github.io/writeups.html" target="__blank__"> Hacking Articles and CTF Write-Ups </a>
 
 <hr>
