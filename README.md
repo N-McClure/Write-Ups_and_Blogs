@@ -13,9 +13,6 @@ Below are the links to them, the live articles are hosted on my blog. <br>
 <h2> CyberSci 2025 (Regionals): </h2>
 <a href="https://n-mcclure.github.io/blog-post.html?slug=cybersci-ctf-2025-they-didnt-listen-warmup" target="__blank__"> They Didn't Listen (Warmup)</a>
 
-<h2> Flare - Darkroom CTF 2026: </h2>
-<a href="https://n-mcclure.github.io/blog-post.html?slug=flare-darkroom-ctf-the-drive-by" target="__blank__"> Challenge 1 - The Drive By</a><br>
-
 <hr>
 
 # Hacking & Research Write-Ups
