@@ -20,7 +20,7 @@ Below are the links to them, the live articles are hosted on my site. <br>
 <a href="https://n-mcclure.github.io/blog-post.html?slug=my-first-reported-vuln-fake-wp-plugin" target="__blank__">My First Reported Vulnerability - Fake WordPress Plugin</a><br>
 <a href="https://n-mcclure.github.io/blog-post.html?slug=getting-my-hands-dirty-breaking-down-a-sextortion-scam" target="__blank__">Getting My Hands Dirty Breaking Down a Sextortion Scam</a><br>
 <a href="https://n-mcclure.github.io/blog-post.html?slug=getting-familiar-with-digital-forensics-via-enron-scandal-analysis" target="__blank__">Getting Familiar With Digital Forensics - Enron Scandal Analysis</a><br>
-<a href="https://n-mcclure.github.io/blog-post.html?slug=breaking-down-and-reverse-engineering-psag-agent" target="__blank__">Breaking Down And Reverse Engineering The PSAG Agent RAT</a><br>
+<a href="https://n-mcclure.github.io/blog-post.html?slug=breaking-down-and-reverse-engineering-psag-agent" target="__blank__">School Resource Or Malware - Breaking Down The PSAG Agent RAT</a><br>
 
 <hr>
 
